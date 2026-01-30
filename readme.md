@@ -8,7 +8,7 @@ pwd (от англ. <strong><em>p</em></strong><em>rint <strong>w</strong>orking
 
 `cd first-project` (от англ. <strong><em>c</em></strong><em>hange <strong>d</strong>irectory</em>, «сменить директорию») — перейди в папку first-project;
 
-`cd first-project/html` — перейди в папку html, которая находится в папке first-project;
+`cd first-project/html` — перейди в папку html, котора я находится в папке first-project;
 
 `cd ..` — перейди на уровень выше, в родительскую папку;
 
